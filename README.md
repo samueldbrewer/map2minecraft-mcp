@@ -12,6 +12,12 @@ This is a hosted remote MCP server. There is nothing to install and no API key.
 - **Official MCP Registry name:** `com.map2minecraft/map2minecraft`
 - **Server card:** https://map2minecraft.com/mcp/server-card
 
+## Glama listing
+
+[![Map2Minecraft MCP connector](https://glama.ai/mcp/connectors/com.map2minecraft/map2minecraft/badges/score.svg)](https://glama.ai/mcp/connectors/com.map2minecraft/map2minecraft)
+
+On the Glama listing you can browse the tools and try the server online before connecting it.
+
 ## Connect
 
 Claude Code:
